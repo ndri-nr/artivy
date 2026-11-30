@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Folio | Artivy</title>
-    <meta name="description" content="Folio, Artivy's ebook reader, collects no personal data and has no internet permission. Here is what it stores, and where.">
+    <meta name="description" content="Folio, Artivy's ebook reader, collects no personal data. It goes online only for features you use: word look-up, translation, and books you add from a web link.">
     <link rel="canonical" href="https://artivy.id/apps/folio/privacy-policy.html">
 
     <link rel="icon" type="image/svg+xml" href="../../assets/logo-mark.svg">
@@ -16,7 +16,7 @@
     <meta property="og:site_name" content="Artivy">
     <meta property="og:locale" content="en">
     <meta property="og:title" content="Privacy Policy - Folio">
-    <meta property="og:description" content="Folio, Artivy's ebook reader, collects no personal data and has no internet permission. Here is what it stores, and where.">
+    <meta property="og:description" content="Folio, Artivy's ebook reader, collects no personal data. It goes online only for features you use: word look-up, translation, and books you add from a web link.">
     <meta property="og:url" content="https://artivy.id/apps/folio/privacy-policy.html">
 
     <link rel="stylesheet" href="../../css/styles.css">
@@ -84,19 +84,45 @@
     <div class="policy-container">
         <a href="../../index.html" class="back-button">← Back to Artivy</a>
         <h1>Privacy Policy for Folio</h1>
-        <p><strong>Effective Date:</strong> November 29, 2026</p>
+        <p><strong>Effective Date:</strong> November 30, 2026</p>
 
         <p>Folio is a native Android ebook reader, published by Artivy, for EPUB, PDF, MOBI,
             CBZ (comics), and TXT files. It has no Artivy server, no account, no ads, and no
-            analytics. This policy explains what Folio stores, where it is kept, and why Folio
-            collects no personal data at all.</p>
+            analytics. This policy explains what Folio stores, where it is kept, and what it sends
+            over the internet when you use its online features.</p>
 
         <h2>1. The data Folio collects</h2>
-        <p>None. Folio does not collect, transmit, or share any personal information. The app
-            <strong>does not request the INTERNET permission</strong>, so Android does not allow
-            it to connect to any network: it cannot send anything anywhere, to Artivy or to anyone
-            else. Folio contains no advertising SDK, no analytics or tracking SDK, and no
-            crash-reporting service.</p>
+        <p>Artivy collects nothing. Folio has no Artivy server, no account, and contains no
+            advertising SDK, no analytics or tracking SDK, and no crash-reporting service. Folio
+            uses the internet only for the features below, and only when you use them. While
+            Folio is closed it makes no network requests.</p>
+        <ul>
+            <li><strong>Look up:</strong> when you look up a word, that word is sent to
+                <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a>
+                (Wikimedia Foundation) and to
+                <a href="https://dictionaryapi.dev/" target="_blank" rel="noopener">dictionaryapi.dev</a>
+                to fetch its definition. Wiktionary content is available under CC BY-SA, as credited
+                in the app.</li>
+            <li><strong>Translation (on device):</strong> translating a word or a page uses Google
+                ML Kit. Its language models are downloaded from Google the first time you use a
+                language; translation itself then runs on your phone. ML Kit may send Google basic
+                usage and performance metrics under
+                <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">Google's ML Kit terms</a>.</li>
+            <li><strong>Better translation (optional):</strong> if you turn it on and enter an API
+                key, the text being translated is sent to the AI translation service you chose
+                (Agnes AI by default, or any address you enter) and processed under that
+                service's own privacy policy. Your API key is stored only in Folio's private
+                storage on your phone; it is not included in backups or in your library
+                folder.</li>
+            <li><strong>Web books (Beta):</strong> when you add a book from a web link, Folio
+                visits that site in a hidden browser view to read its chapter list and chapters,
+                one page at a time, and checks it for new chapters about once a day while Folio is
+                open. Like any browser, this sends the site your IP address and a standard
+                browser identification, and the site may set cookies, which stay in Folio's
+                private storage. The site's own privacy policy applies to those visits. If a site
+                shows a "verify you are human" check, Folio shows you that page so you can
+                complete it.</li>
+        </ul>
 
         <h2>2. What Folio stores on your device</h2>
         <p>Everything Folio keeps stays on your phone:</p>
@@ -104,6 +130,10 @@
             <li><strong>Your books:</strong> kept in a folder you choose (Documents/Folio by
                 default). Groups you create are real subfolders inside it. Files you open in Folio
                 with "Open with" or share to it from another app are imported into this folder.</li>
+            <li><strong>Web books:</strong> chapters downloaded from a link you added are saved
+                as an EPUB file in your Folio folder, together with the link it came from.</li>
+            <li><strong>Saved translations:</strong> page translations are saved on your phone so
+                they do not have to be fetched again.</li>
             <li><strong>Your library data:</strong> reading progress, highlights and notes,
                 bookmarks, groups, reading streak and daily goal, and settings. These are stored in
                 the app's private storage and mirrored to a hidden file,
@@ -132,11 +162,11 @@
         <h3>App updates</h3>
         <p>When installed from Google Play, Folio asks the Play Store app on your phone whether a
             newer version is available, and Play offers to install it. That check is handled by
-            Google Play under Google's own privacy policy; Folio itself sends nothing and still has
-            no internet permission.</p>
+            Google Play under Google's own privacy policy.</p>
 
         <h2>6. Permissions</h2>
-        <p>Folio requests no internet permission and no storage permission. It reaches your books
+        <p>Folio requests the internet permission, used only for the features in section 1, and
+            no storage permission. It reaches your books
             folder through Android's Storage Access Framework, which gives Folio access only to the
             folder you explicitly choose. It asks for no access to your contacts, location, camera,
             microphone, or any other sensitive part of the device.</p>
@@ -150,11 +180,14 @@
                 completely.</li>
         </ul>
         <p>Because Artivy holds none of your data, there is nothing on an Artivy server to
-            request or delete.</p>
+            request or delete. To remove a Better translation API key, tap Remove under Better translation in Settings, or
+            uninstall the app. Data you sent to a third-party service (a dictionary, translation
+            service, or website) is held by that service under its own policy.</p>
 
         <h2>8. Children's privacy</h2>
         <p>Folio is a general-audience app and is not directed at children specifically. It does
-            not collect any information from anyone, including children.</p>
+            not collect any information from anyone, including children; Artivy receives nothing
+            from the app.</p>
 
         <h2>9. Changes to this Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time. Changes are published on this page
